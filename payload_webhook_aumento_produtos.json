@@ -1,0 +1,225 @@
+{
+  "client_id": "cliente_0001",
+  "run_id": "run_0004",
+  "analysisId": "analise_vendas_0004",
+  "analysisType": "vendas",
+  "focus": "analisar a previsao para o proximo mes",
+  "data": [
+    {
+      "id_venda": 1,
+      "data": "2025-10-05",
+      "cliente": "Joao Silva",
+      "produto": "Mouse",
+      "quantidade": 10,
+      "valor_unitario": 80.00,
+      "valor_total": 800.00
+    },
+    {
+      "id_venda": 2,
+      "data": "2025-10-06",
+      "cliente": "Maria Oliveira",
+      "produto": "Teclado",
+      "quantidade": 6,
+      "valor_unitario": 120.00,
+      "valor_total": 720.00
+    },
+    {
+      "id_venda": 3,
+      "data": "2025-10-07",
+      "cliente": "Carlos Souza",
+      "produto": "Monitor",
+      "quantidade": 3,
+      "valor_unitario": 950.00,
+      "valor_total": 2850.00
+    },
+    {
+      "id_venda": 4,
+      "data": "2025-10-08",
+      "cliente": "Ana Paula",
+      "produto": "Notebook",
+      "quantidade": 2,
+      "valor_unitario": 3500.00,
+      "valor_total": 7000.00
+    },
+    {
+      "id_venda": 5,
+      "data": "2025-11-05",
+      "cliente": "Pedro Lima",
+      "produto": "Mouse",
+      "quantidade": 12,
+      "valor_unitario": 80.00,
+      "valor_total": 960.00
+    },
+    {
+      "id_venda": 6,
+      "data": "2025-11-06",
+      "cliente": "Fernanda Alves",
+      "produto": "Teclado",
+      "quantidade": 8,
+      "valor_unitario": 120.00,
+      "valor_total": 960.00
+    },
+    {
+      "id_venda": 7,
+      "data": "2025-11-07",
+      "cliente": "Lucas Pereira",
+      "produto": "Monitor",
+      "quantidade": 4,
+      "valor_unitario": 950.00,
+      "valor_total": 3800.00
+    },
+    {
+      "id_venda": 8,
+      "data": "2025-11-08",
+      "cliente": "Juliana Costa",
+      "produto": "Notebook",
+      "quantidade": 2,
+      "valor_unitario": 3500.00,
+      "valor_total": 7000.00
+    },
+    {
+      "id_venda": 9,
+      "data": "2025-12-05",
+      "cliente": "Rafael Souza",
+      "produto": "Mouse",
+      "quantidade": 15,
+      "valor_unitario": 80.00,
+      "valor_total": 1200.00
+    },
+    {
+      "id_venda": 10,
+      "data": "2025-12-06",
+      "cliente": "Patricia Mendes",
+      "produto": "Teclado",
+      "quantidade": 10,
+      "valor_unitario": 120.00,
+      "valor_total": 1200.00
+    },
+    {
+      "id_venda": 11,
+      "data": "2025-12-07",
+      "cliente": "Bruno Rocha",
+      "produto": "Monitor",
+      "quantidade": 5,
+      "valor_unitario": 950.00,
+      "valor_total": 4750.00
+    },
+    {
+      "id_venda": 12,
+      "data": "2025-12-08",
+      "cliente": "Camila Nunes",
+      "produto": "Notebook",
+      "quantidade": 3,
+      "valor_unitario": 3500.00,
+      "valor_total": 10500.00
+    },
+    {
+      "id_venda": 13,
+      "data": "2026-01-05",
+      "cliente": "Diego Martins",
+      "produto": "Mouse",
+      "quantidade": 18,
+      "valor_unitario": 80.00,
+      "valor_total": 1440.00
+    },
+    {
+      "id_venda": 14,
+      "data": "2026-01-06",
+      "cliente": "Renata Gomes",
+      "produto": "Teclado",
+      "quantidade": 12,
+      "valor_unitario": 120.00,
+      "valor_total": 1440.00
+    },
+    {
+      "id_venda": 15,
+      "data": "2026-01-07",
+      "cliente": "Tiago Silva",
+      "produto": "Monitor",
+      "quantidade": 6,
+      "valor_unitario": 950.00,
+      "valor_total": 5700.00
+    },
+    {
+      "id_venda": 16,
+      "data": "2026-01-08",
+      "cliente": "Amanda Costa",
+      "produto": "Notebook",
+      "quantidade": 4,
+      "valor_unitario": 3500.00,
+      "valor_total": 14000.00
+    },
+    {
+      "id_venda": 17,
+      "data": "2026-02-05",
+      "cliente": "Gustavo Farias",
+      "produto": "Mouse",
+      "quantidade": 22,
+      "valor_unitario": 80.00,
+      "valor_total": 1760.00
+    },
+    {
+      "id_venda": 18,
+      "data": "2026-02-06",
+      "cliente": "Larissa Prado",
+      "produto": "Teclado",
+      "quantidade": 15,
+      "valor_unitario": 120.00,
+      "valor_total": 1800.00
+    },
+    {
+      "id_venda": 19,
+      "data": "2026-02-07",
+      "cliente": "Ricardo Nunes",
+      "produto": "Monitor",
+      "quantidade": 8,
+      "valor_unitario": 950.00,
+      "valor_total": 7600.00
+    },
+    {
+      "id_venda": 20,
+      "data": "2026-02-08",
+      "cliente": "Priscila Araujo",
+      "produto": "Notebook",
+      "quantidade": 5,
+      "valor_unitario": 3500.00,
+      "valor_total": 17500.00
+    },
+    {
+      "id_venda": 21,
+      "data": "2026-03-05",
+      "cliente": "Vinicius Melo",
+      "produto": "Mouse",
+      "quantidade": 27,
+      "valor_unitario": 80.00,
+      "valor_total": 2160.00
+    },
+    {
+      "id_venda": 22,
+      "data": "2026-03-06",
+      "cliente": "Bianca Souza",
+      "produto": "Teclado",
+      "quantidade": 18,
+      "valor_unitario": 120.00,
+      "valor_total": 2160.00
+    },
+    {
+      "id_venda": 23,
+      "data": "2026-03-07",
+      "cliente": "Marcelo Pires",
+      "produto": "Monitor",
+      "quantidade": 10,
+      "valor_unitario": 950.00,
+      "valor_total": 9500.00
+    },
+    {
+      "id_venda": 24,
+      "data": "2026-03-08",
+      "cliente": "Helena Duarte",
+      "produto": "Notebook",
+      "quantidade": 6,
+      "valor_unitario": 3500.00,
+      "valor_total": 21000.00
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "client_id": "cliente_0001",
+  "run_id": "run_0002",
+  "analysisId": "analise_vendas_0002",
+  "analysisType": "vendas",
+  "focus": "analisar qual foi o produto que mais vendeu",
+  "data": [
+    {
+      "id_venda": 1,
+      "data": "2026-02-10",
+      "cliente": "João Silva",
+      "produto": "Notebook",
+      "quantidade": 2,
+      "valor_unitario": 3500.00,
+      "valor_total": 7000.00
+    },
+    {
+      "id_venda": 2,
+      "data": "2026-02-11",
+      "cliente": "Maria Oliveira",
+      "produto": "Mouse",
+      "quantidade": 5,
+      "valor_unitario": 80.00,
+      "valor_total": 400.00
+    },
+    {
+      "id_venda": 3,
+      "data": "2026-02-12",
+      "cliente": "Carlos Souza",
+      "produto": "Teclado",
+      "quantidade": 3,
+      "valor_unitario": 120.00,
+      "valor_total": 360.00
+    },
+    {
+      "id_venda": 4,
+      "data": "2026-02-12",
+      "cliente": "Ana Paula",
+      "produto": "Monitor",
+      "quantidade": 1,
+      "valor_unitario": 950.00,
+      "valor_total": 950.00
+    },
+    {
+      "id_venda": 5,
+      "data": "2026-02-13",
+      "cliente": "Pedro Lima",
+      "produto": "Mouse",
+      "quantidade": 10,
+      "valor_unitario": 80.00,
+      "valor_total": 800.00
+    },
+    {
+      "id_venda": 6,
+      "data": "2026-02-13",
+      "cliente": "Fernanda Alves",
+      "produto": "Notebook",
+      "quantidade": 1,
+      "valor_unitario": 3500.00,
+      "valor_total": 3500.00
+    },
+    {
+      "id_venda": 7,
+      "data": "2026-02-13",
+      "cliente": "Lucas Pereira",
+      "produto": "Mouse",
+      "quantidade": 7,
+      "valor_unitario": 80.00,
+      "valor_total": 560.00
+    },
+    {
+      "id_venda": 8,
+      "data": "2026-02-13",
+      "cliente": "Juliana Costa",
+      "produto": "Teclado",
+      "quantidade": 2,
+      "valor_unitario": 120.00,
+      "valor_total": 240.00
+    },
+    {
+      "id_venda": 9,
+      "data": "2026-02-13",
+      "cliente": "Rafael Souza",
+      "produto": "Mouse",
+      "quantidade": 4,
+      "valor_unitario": 80.00,
+      "valor_total": 320.00
+    },
+    {
+      "id_venda": 10,
+      "data": "2026-02-13",
+      "cliente": "Patricia Mendes",
+      "produto": "Notebook",
+      "quantidade": 1,
+      "valor_unitario": 3500.00,
+      "valor_total": 3500.00
+    }
+  ]
+}
